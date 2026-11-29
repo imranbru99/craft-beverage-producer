@@ -249,5 +249,7 @@ Staff: line updates and appointment status."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
